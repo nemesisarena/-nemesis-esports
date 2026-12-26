@@ -534,8 +534,8 @@ footer {
     display:block;
   }
 
-  .nav-actions .btn-dark {
-    display:none;
+  .nav-actions #navLogout {
+  display:none;
   }
 
   .hero {
@@ -714,7 +714,6 @@ footer {
 }
 </style>
 </head>
-
 <body>
 
 <div class="topbar">
@@ -1096,6 +1095,7 @@ footer {
 <!-- FOOTER -->
 
 <footer>
+  
   <div class="container footer-inner">
 
     <div>
@@ -1239,29 +1239,169 @@ footer {
 
     </form>
 
-    <!-- PROFILE -->
+    
+<!-- NEMESIS PREMIUM PLAYER DASHBOARD -->
 
-    <div id="profileSection" class="hidden">
+<div id="profileSection" class="hidden">
 
-      <div class="profile-box">
-        <p>PLAYER NAME</p>
-        <strong id="profileName">-</strong>
+  <div class="nemesis-dashboard">
 
-        <p>FREE FIRE UID</p>
-        <strong id="profileUID">-</strong>
+    <!-- PLAYER HEADER -->
 
-        <p>EMAIL</p>
-        <strong id="profileEmail">-</strong>
+    <div class="nd-player-header">
 
-        <p>ACCOUNT STATUS</p>
-        <strong class="status">ACTIVE</strong>
+      <div class="nd-brand">
+        <span class="nd-brand-mark">N</span>
+        <div>
+          <strong>NEMESIS</strong>
+          <small>ARENA</small>
+        </div>
       </div>
 
-      <button class="btn btn-dark full-btn" id="profileLogout">
-        LOGOUT
+      <div class="nd-player-info">
+
+        <div class="nd-avatar-wrap">
+          <img
+            id="playerProfilePhoto"
+            src="https://placehold.co/120x120/171717/ffffff?text=PLAYER"
+            alt="Player Profile Photo"
+          >
+
+          <label for="profilePhotoInput" class="nd-photo-edit">
+            ✎
+          </label>
+
+          <input
+            type="file"
+            id="profilePhotoInput"
+            accept="image/*"
+            hidden
+          >
+        </div>
+
+        <div class="nd-player-details">
+          <h2 id="profileName">PLAYER NAME</h2>
+          <p>UID: <span id="profileUID">-</span></p>
+          <p id="profileEmail">-</p>
+          <span class="nd-member-badge">♛ ARENA MEMBER</span>
+        </div>
+
+      </div>
+
+      <div class="nd-account-status">● ACTIVE</div>
+
+    </div>
+
+
+    <!-- DASHBOARD TABS -->
+
+    <div class="nd-tabs">
+      <button class="nd-tab">PROFILE</button>
+      <button class="nd-tab nd-active">WALLET</button>
+      <button class="nd-tab">TOURNAMENTS</button>
+      <button class="nd-tab">SETTINGS</button>
+    </div>
+
+
+    <!-- WALLET BALANCE -->
+
+    <div class="nd-wallet-card">
+
+      <div class="nd-wallet-label">▣ WALLET BALANCE</div>
+
+      <h1 id="walletBalance">₹0.00</h1>
+
+      <span class="nd-wallet-tag">♛ NEMESIS ARENA WALLET</span>
+
+      <div class="nd-wallet-emblem">N</div>
+
+    </div>
+
+
+    <!-- WALLET ACTIONS -->
+
+    <div class="nd-wallet-actions">
+
+      <button type="button" id="addMoneyBtn">
+        <span>⊕</span>
+        ADD MONEY
+      </button>
+
+      <button type="button" id="withdrawBtn">
+        <span>▣</span>
+        WITHDRAW
+      </button>
+
+      <button type="button" id="sendMoneyBtn">
+        <span>➤</span>
+        SEND
+      </button>
+
+      <button type="button" id="historyBtn">
+        <span>▤</span>
+        HISTORY
       </button>
 
     </div>
+
+
+    <!-- BALANCE BREAKDOWN -->
+
+    <div class="nd-balance-breakdown">
+
+      <div>
+        <span>🏆</span>
+        <small>Winning Balance</small>
+        <strong id="winningBalance">₹0.00</strong>
+      </div>
+
+      <div>
+        <span>▣</span>
+        <small>Deposit Balance</small>
+        <strong id="depositBalance">₹0.00</strong>
+      </div>
+
+      <div>
+        <span>🎁</span>
+        <small>Bonus Balance</small>
+        <strong id="bonusBalance">₹0.00</strong>
+      </div>
+
+    </div>
+
+
+    <!-- TRANSACTION HISTORY -->
+
+    <div class="nd-transactions">
+
+      <div class="nd-transaction-heading">
+        <h3>RECENT TRANSACTIONS</h3>
+        <button type="button" id="viewAllTransactions">
+          VIEW ALL ›
+        </button>
+      </div>
+
+      <div id="transactionList">
+
+        <div class="nd-empty-transactions">
+          No transactions yet.
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- LOGOUT -->
+
+    <button class="btn btn-dark full-btn" id="profileLogout">
+      LOGOUT
+    </button>
+
+  </div>
+
+</div>
+
 
     <div class="form-message" id="formMessage"
       role="status" aria-live="polite"></div>
@@ -1765,4 +1905,5 @@ console.log("NEMESIS ARENA initialized successfully.");
 </script>
 
 </body>
+  
 </html>
