@@ -712,6 +712,701 @@ footer {
   html {scroll-behavior:auto;}
   *,*::before,*::after {transition:none !important;}
 }
+  /* NEMESIS PREMIUM DASHBOARD */
+
+.nemesis-dashboard {
+  background: #101010;
+  color: #fff;
+  padding: 28px;
+  border: 1px solid #50121d;
+  border-radius: 16px;
+  max-width: 900px;
+  margin: 20px auto;
+  box-shadow: 0 15px 50px rgba(0,0,0,.5);
+}
+
+.nd-player-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #292929;
+  padding-bottom: 20px;
+}
+
+.nd-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+}
+
+.nd-brand-mark {
+  background: #e50922;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.nd-player-info {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 28px 0;
+}
+
+.nd-avatar-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+#playerProfilePhoto {
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e50922;
+  background: #202020;
+}
+
+.nd-player-info h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.nd-player-info p {
+  color: #aaa;
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+.nd-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  margin: 25px 0;
+  padding-bottom: 10px;
+}
+
+.nd-tab {
+  background: #202020;
+  color: #aaa;
+  border: 1px solid #383838;
+  padding: 13px 20px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.nd-tab.nd-active {
+  background: #e50922;
+  color: white;
+  border-color: #e50922;
+}
+
+.nd-wallet-card {
+  background: linear-gradient(135deg,#390b13,#171010 65%,#090909);
+  border: 1px solid #8b1729;
+  border-radius: 14px;
+  padding: 25px;
+  margin: 20px 0;
+}
+
+.nd-wallet-card h3 {
+  color: #aaa;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.nd-wallet-card strong {
+  display: block;
+  font-size: 36px;
+  margin-top: 12px;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.nd-wallet-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.nd-wallet-actions button {
+  flex: 1;
+  min-width: 110px;
+  background: #202020;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 7px;
+  padding: 14px 10px;
+  font-weight: 800;
+}
+
+.nd-wallet-actions button:first-child {
+  background: #e50922;
+  border-color: #e50922;
+}
+
+.nd-balance-breakdown {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.nd-balance-breakdown > div {
+  background: #191919;
+  border: 1px solid #303030;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.nd-balance-breakdown small {
+  display: block;
+  color: #999;
+  margin-bottom: 8px;
+}
+
+.nd-balance-breakdown strong {
+  font-size: 17px;
+  color: white;
+}
+
+#transactionList {
+  background: #181818;
+  border-radius: 10px;
+  padding: 15px;
+  color: #aaa;
+}
+
+#profileLogout {
+  margin-top: 25px;
+}
+
+@media(max-width:600px) {
+  .nemesis-dashboard {
+    padding: 17px;
+    margin: 10px;
+  }
+
+  .nd-player-info {
+    align-items: flex-start;
+  }
+
+  #playerProfilePhoto {
+    width: 78px;
+    height: 78px;
+  }
+
+  .nd-player-info h2 {
+    font-size: 18px;
+  }
+
+  .nd-balance-breakdown {
+    grid-template-columns: 1fr;
+  }
+
+  .nd-wallet-card strong {
+    font-size: 29px;
+  }
+}
+  /* MOBILE DASHBOARD FIX */
+
+.nd-brand-mark {
+  display: none;
+}
+
+.nd-brand {
+  display: none;
+}
+
+.nd-player-info {
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.nd-avatar-wrap {
+  width: 100px;
+  height: 100px;
+}
+
+#playerProfilePhoto {
+  display: block;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.nd-tabs {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.nd-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.nd-wallet-card h3 {
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.nd-wallet-card {
+  overflow: hidden;
+}
+
+.nd-wallet-card strong {
+  overflow-wrap: anywhere;
+}
+
+@media(max-width:600px) {
+  .nd-player-header {
+    display: none;
+  }
+
+  .nd-tabs {
+    gap: 7px;
+  }
+
+  .nd-tab {
+    flex: 0 0 auto;
+    padding: 12px 15px;
+  }
+}
+  /* NEMESIS ARENA PREMIUM DASHBOARD FIX */
+
+.nemesis-dashboard {
+  width: 100%;
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 28px;
+  background: #0b0b0b;
+  color: #fff;
+  border: 1px solid #5a1020;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(255, 0, 45, 0.12);
+}
+
+.nd-player-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nd-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+  letter-spacing: 3px;
+}
+
+.nd-brand-mark {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background: #ed002b;
+  border-radius: 14px;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.nd-player-info {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 28px;
+  padding: 22px;
+  background: #111;
+  border: 1px solid #48101c;
+  border-radius: 18px;
+}
+
+.nd-avatar-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+#playerProfilePhoto {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  border: 4px solid #ed002b;
+  object-fit: cover;
+  background: #191919;
+}
+
+.nd-player-details h2 {
+  margin: 0 0 12px;
+  font-size: 25px;
+}
+
+.nd-player-details p {
+  margin: 8px 0;
+  color: #aaa;
+  overflow-wrap: anywhere;
+}
+
+.nd-account-status {
+  margin-top: 20px;
+  color: #21d483;
+  font-weight: 700;
+}
+
+.nd-tabs {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin: 25px 0;
+  padding-bottom: 8px;
+}
+
+.nd-tab {
+  flex: 0 0 auto;
+  padding: 14px 22px;
+  border: 1px solid #383838;
+  border-radius: 12px;
+  background: #1a1a1a;
+  color: #ccc;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.nd-tab.nd-active {
+  background: #ed002b;
+  border-color: #ed002b;
+  color: #fff;
+}
+
+.nd-wallet-card {
+  padding: 28px;
+  margin: 20px 0;
+  border: 1px solid #8d1730;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #390914, #151010 75%);
+}
+
+.nd-wallet-label {
+  color: #ddd;
+  font-size: 17px;
+  letter-spacing: 1px;
+}
+
+#profileSection #walletBalance {
+  margin: 12px 0;
+  font-size: 42px;
+  font-weight: 900;
+}
+
+.nd-wallet-tag {
+  color: #bbb;
+  font-size: 14px;
+}
+
+.nd-wallet-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.nd-wallet-actions button {
+  min-height: 50px;
+  padding: 12px;
+  border: 1px solid #ed002b;
+  border-radius: 12px;
+  background: #ed002b;
+  color: #fff;
+  font-weight: 800;
+}
+
+.nd-balance-breakdown {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.nd-balance-breakdown > div {
+  padding: 16px;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  background: #151515;
+}
+
+.nd-balance-breakdown small {
+  display: block;
+  color: #aaa;
+  margin: 8px 0;
+}
+
+.nd-balance-breakdown strong {
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .nemesis-dashboard {
+    padding: 16px;
+    margin: 10px auto;
+  }
+
+  .nd-player-info {
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px;
+  }
+
+  #playerProfilePhoto {
+    width: 82px;
+    height: 82px;
+  }
+
+  .nd-player-details h2 {
+    font-size: 20px;
+  }
+
+  .nd-tab {
+    padding: 12px 16px;
+  }
+
+  .nd-balance-breakdown {
+    grid-template-columns: 1fr;
+  }
+
+  .nd-wallet-card {
+    padding: 20px;
+  }
+}
+  /* WALLET PAYMENT PANEL */
+
+#walletPaymentPanel {
+  background: #151515;
+  border: 1px solid #444;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 20px 0;
+  color: white;
+  text-align: center;
+}
+
+#walletPaymentPanel h3 {
+  color: #ed002b;
+  margin-bottom: 15px;
+}
+
+#walletPaymentPanel input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  background: #222;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 10px;
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+#walletPaymentPanel button {
+  width: 100%;
+  padding: 14px;
+  background: #ed002b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+#walletPaymentPanel .qr-box {
+  background: white;
+  padding: 12px;
+  width: 210px;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 15px auto;
+  border-radius: 12px;
+}
+
+#walletPaymentPanel .qr-box img {
+  width: 100%;
+  display: block;
+}
+
+.payment-popup-box {
+  background: #181818;
+  color: white;
+  border: 1px solid #ed002b;
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 350px;
+  width: 100%;
+}
+  /* ADD MONEY CENTER POPUP */
+
+#walletPaymentPanel {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(100% - 40px);
+  max-width: 400px;
+  max-height: 85vh;
+  overflow-y: auto;
+  z-index: 99999;
+  margin: 0;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #151515;
+  border: 1px solid #ed002b;
+  border-radius: 18px;
+  box-shadow: 0 0 0 100vmax rgba(0,0,0,0.85);
+}
+
+#walletPaymentPanel h3 {
+  color: #ed002b;
+  text-align: center;
+}
+
+#paymentPopup {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  background: rgba(0,0,0,0.9);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+  /* NEMESIS WITHDRAWAL PANEL */
+#withdrawPanel {
+  display: none;
+  background: #151515;
+  border: 1px solid #ed002b;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 20px 0;
+  color: white;
+  text-align: center;
+}
+
+#withdrawPanel h2 {
+  color: #ed002b;
+  margin-bottom: 12px;
+}
+
+#withdrawPanel input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  margin: 10px 0;
+  background: #222;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+#withdrawPanel button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  background: #ed002b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.withdraw-balance {
+  background: #222;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+#withdrawMessage {
+  margin-top: 12px;
+  color: #fff;
+}
+  /* NEMESIS ADMIN PANEL */
+#nemesisAdmin {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  overflow-y: auto;
+  background: #090909;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #ed002b;
+  padding-bottom: 15px;
+}
+
+.admin-header h1 {
+  color: #ed002b;
+  font-size: 22px;
+}
+
+.admin-header button,
+.admin-card button {
+  background: #ed002b;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.admin-stats {
+  margin: 25px 0;
+}
+
+.admin-card {
+  background: #191919;
+  border: 1px solid #ed002b;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.admin-card h2 {
+  font-size: 30px;
+  color: #ed002b;
+}
+
+#nemesisAdmin h2 {
+  color: #ed002b;
+}
+
+#adminWithdrawalList {
+  background: #191919;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #333;
+}
+
+@media(max-width:600px) {
+  #nemesisAdmin {
+    padding: 14px;
+  }
+}
 </style>
 </head>
 <body>
@@ -1262,10 +1957,10 @@ footer {
 
         <div class="nd-avatar-wrap">
           <img
-            id="playerProfilePhoto"
-            src="https://placehold.co/120x120/171717/ffffff?text=PLAYER"
-            alt="Player Profile Photo"
-          >
+  id="playerProfilePhoto"
+  src="https://placehold.co/120x120/151515/ffffff?text=PLAYER"
+  alt="Player Profile Photo"
+>
 
           <label for="profilePhotoInput" class="nd-photo-edit">
             ✎
@@ -1343,10 +2038,81 @@ footer {
       </button>
 
     </div>
+<!-- ADD MONEY PAYMENT PANEL -->
+<div id="walletPaymentPanel" style="display:none;">
+<button
+  type="button"
+  id="closeWalletPayment"
+  style="width:auto;float:right;background:#333;padding:8px 14px;margin:0 0 10px;"
+>✕</button>
 
+<div style="clear:both;"></div>
+  <h3>ADD MONEY TO WALLET</h3>
 
+  <input
+    type="number"
+    id="nemesisAmount"
+    placeholder="Enter Amount (₹)"
+    min="1"
+  >
+
+  <button id="showPaymentQR">CONTINUE</button>
+
+  <div id="paymentQRSection" style="display:none;">
+    <h3>SCAN & PAY</h3>
+
+    <div class="qr-box">
+      <img src="nemesis_upi_payment_card.png" alt="UPI QR Code">
+    </div>
+
+    <p id="paymentAmountText"></p>
+    <p>Scan QR and pay using any UPI app.</p>
+
+    <button id="submitPayment">SUBMIT PAYMENT</button>
+  </div>
+
+  <div id="paymentPopup" style="display:none;">
+    <div class="payment-popup-box">
+      <h2>Payment In Progress</h2>
+      <p>Your payment request has been submitted.</p>
+      <h3>Your amount will be added to your wallet within 24 hours.</h3>
+      <button id="closePaymentPopup">OK</button>
+    </div>
+  </div>
+
+</div>
     <!-- BALANCE BREAKDOWN -->
+<!-- NEMESIS WITHDRAWAL PANEL -->
+<div id="withdrawPanel" style="display:none;">
 
+  <button id="closeWithdraw">✕ CLOSE</button>
+
+  <h2>WITHDRAW WINNINGS</h2>
+  <p>Withdraw your winning balance</p>
+
+  <div class="withdraw-balance">
+    <span>Available Winning Balance</span>
+    <h2 id="withdrawAvailable">₹0</h2>
+  </div>
+
+  <input
+    type="number"
+    id="withdrawAmount"
+    placeholder="Enter Amount (Minimum ₹100)"
+    min="100"
+  >
+
+  <input
+    type="text"
+    id="withdrawUPI"
+    placeholder="Enter Your UPI ID"
+  >
+
+  <button id="submitWithdraw">SUBMIT WITHDRAWAL</button>
+
+  <p id="withdrawMessage"></p>
+
+</div>
     <div class="nd-balance-breakdown">
 
       <div>
@@ -1426,6 +2192,7 @@ from "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
 
 import {
   getFirestore,
+  
   doc,
   setDoc,
   getDoc,
@@ -1899,11 +2666,195 @@ document.querySelectorAll(".join-btn").forEach(button => {
 
 });
 
+// NEMESIS WITHDRAWAL PANEL
+const withdrawBtn = document.getElementById("withdrawBtn");
+const withdrawPanel = document.getElementById("withdrawPanel");
+const closeWithdraw = document.getElementById("closeWithdraw");
+const submitWithdraw = document.getElementById("submitWithdraw");
+const withdrawAmount = document.getElementById("withdrawAmount");
+const withdrawUPI = document.getElementById("withdrawUPI");
+const withdrawMessage = document.getElementById("withdrawMessage");
+const withdrawAvailable = document.getElementById("withdrawAvailable");
+const winningBalanceElement = document.getElementById("winningBalance");
 
+if (withdrawBtn && withdrawPanel) {
+  withdrawBtn.addEventListener("click", function () {
+    const balanceText = winningBalanceElement
+      ? winningBalanceElement.textContent.replace(/[^\d.]/g, "")
+      : "0";
+
+    withdrawAvailable.textContent = "₹" + (Number(balanceText) || 0);
+    withdrawPanel.style.display = "block";
+  });
+}
+
+if (closeWithdraw) {
+  closeWithdraw.addEventListener("click", function () {
+    withdrawPanel.style.display = "none";
+  });
+}
+
+if (submitWithdraw) {
+  submitWithdraw.addEventListener("click", function () {
+    const amount = Number(withdrawAmount.value);
+    const upi = withdrawUPI.value.trim();
+    const balance = Number(
+      (winningBalanceElement?.textContent || "0").replace(/[^\d.]/g, "")
+    ) || 0;
+
+    if (!Number.isFinite(amount) || amount < 100) {
+      withdrawMessage.textContent = "Minimum withdrawal amount is ₹100.";
+      return;
+    }
+
+    if (amount > balance) {
+      withdrawMessage.textContent = "Insufficient winning balance.";
+      return;
+    }
+
+    if (!/^[\w.-]+@[\w.-]+$/.test(upi)) {
+      withdrawMessage.textContent = "Please enter a valid UPI ID.";
+      return;
+    }
+
+    withdrawMessage.textContent =
+      "Request details checked. Secure withdrawal submission is not connected yet.";
+  });
+}
 console.log("NEMESIS ARENA initialized successfully.");
+// PLAYER PROFILE PHOTO PREVIEW
+const photoInput = document.getElementById("profilePhotoInput");
+const playerPhoto = document.getElementById("playerProfilePhoto");
 
+if (photoInput && playerPhoto) {
+  photoInput.addEventListener("change", function () {
+    const file = this.files[0];
+
+    if (file && file.type.startsWith("image/")) {
+      const reader = new FileReader();
+
+      reader.onload = function (event) {
+        playerPhoto.src = event.target.result;
+      };
+
+      reader.readAsDataURL(file);
+    }
+  });
+}
+  // NEMESIS WALLET ADD MONEY SYSTEM
+
+const addMoneyBtn = document.getElementById("addMoneyBtn");
+const walletPanel = document.getElementById("walletPaymentPanel");
+const amountInput = document.getElementById("nemesisAmount");
+const showQRBtn = document.getElementById("showPaymentQR");
+const qrSection = document.getElementById("paymentQRSection");
+const amountText = document.getElementById("paymentAmountText");
+const submitBtn = document.getElementById("submitPayment");
+const paymentPopup = document.getElementById("paymentPopup");
+const closePopup = document.getElementById("closePaymentPopup");
+
+// Open wallet payment panel
+if (addMoneyBtn && walletPanel) {
+  addMoneyBtn.addEventListener("click", function () {
+    walletPanel.style.display = "block";
+    qrSection.style.display = "none";
+    paymentPopup.style.display = "none";
+  });
+}
+
+// Show QR after entering amount
+if (showQRBtn) {
+  showQRBtn.addEventListener("click", function () {
+    const amount = Number(amountInput.value);
+
+    if (!Number.isFinite(amount) || amount < 1) {
+      alert("Please enter a valid amount.");
+      return;
+    }
+
+    amountText.textContent = "Please pay ₹" + amount;
+    qrSection.style.display = "block";
+  });
+}
+
+// Submit payment
+if (submitBtn) {
+  submitBtn.addEventListener("click", function () {
+    paymentPopup.style.display = "flex";
+  });
+}
+
+// Close popup
+if (closePopup) {
+  closePopup.addEventListener("click", function () {
+    paymentPopup.style.display = "none";
+  });
+}
+  const closeWalletPayment = document.getElementById("closeWalletPayment");
+
+if (closeWalletPayment && walletPanel) {
+  closeWalletPayment.addEventListener("click", function () {
+    walletPanel.style.display = "none";
+    qrSection.style.display = "none";
+  });
+}
+  // NEMESIS ADMIN ACCESS
+const ADMIN_EMAIL = "dreadlordgamingyt@gmail.com";
+
+const adminPanel = document.getElementById("nemesisAdmin");
+const adminClose = document.getElementById("adminClose");
+
+onAuthStateChanged(auth, function(user) {
+  const oldAdminButton = document.getElementById("openNemesisAdmin");
+
+  if (oldAdminButton) oldAdminButton.remove();
+
+  if (user && user.email &&
+      user.email.toLowerCase() === ADMIN_EMAIL) {
+
+    const adminButton = document.createElement("button");
+    adminButton.id = "openNemesisAdmin";
+    adminButton.textContent = "ADMIN PANEL";
+    adminButton.style.cssText =
+      "background:#ed002b;color:white;padding:12px;border:0;border-radius:8px;font-weight:bold;margin:10px;";
+
+    document.body.appendChild(adminButton);
+
+    adminButton.addEventListener("click", function() {
+      adminPanel.style.display = "block";
+    });
+  } else if (adminPanel) {
+    adminPanel.style.display = "none";
+  }
+});
+
+if (adminClose) {
+  adminClose.addEventListener("click", function() {
+    adminPanel.style.display = "none";
+  });
+}
 </script>
+<!-- NEMESIS ADMIN PANEL -->
+<div id="nemesisAdmin" style="display:none;">
 
+  <div class="admin-header">
+    <h1>NEMESIS ADMIN</h1>
+    <button id="adminClose">CLOSE</button>
+  </div>
+
+  <div class="admin-stats">
+    <div class="admin-card">
+      <h3>WITHDRAWAL REQUESTS</h3>
+      <h2 id="adminWithdrawalCount">0</h2>
+    </div>
+  </div>
+
+  <h2>WITHDRAWAL MANAGEMENT</h2>
+  <div id="adminWithdrawalList">
+    <p>No withdrawal requests found.</p>
+  </div>
+
+</div>
 </body>
   
 </html>
